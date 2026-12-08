@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-sahil.svg",
+  "backgroundColor": "#13112a",
+  "foregroundColor": "#f5f3ff",
+  "strongColor": "#ffc53d",
+  "weakColor": "#8a85b3",
+  "radarColor": "#9b7bff",
+  "growingAnimation": true,
+  "contribColors": ["#2e2a57", "#2f5bff", "#9b7bff", "#ff5a36", "#ffc53d"]
+}
