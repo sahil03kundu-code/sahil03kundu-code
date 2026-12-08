@@ -50,6 +50,20 @@ I study AI & ML at Techno India University in Kolkata. I like ideas that start i
 <img src="assets/title-all.svg" height="44" alt="Every public project"/>
 
 <!-- PROJECTS:START -->
+| Project | What it is | Stack | Updated |
+|:--|:--|:--|:--|
+| [**agency-autopilot**](https://github.com/sahil03kundu-code/agency-autopilot) | — | 🟦 Python | 5d ago |
+| [**AIML-LAB**](https://github.com/sahil03kundu-code/AIML-LAB) | — | 🟧 Jupyter Notebook | 13d ago |
+| [**AuraKinetix**](https://github.com/sahil03kundu-code/AuraKinetix) | — | 🟦 Python | 25d ago |
+| [**devops_practice**](https://github.com/sahil03kundu-code/devops_practice) | My daily Git, GitHub and Linux placement preparation journey |  — | 27d ago |
+| [**echoofme**](https://github.com/sahil03kundu-code/echoofme) | — | 🟥 HTML | Aug 2026 |
+| [**ArduPilot-SITL**](https://github.com/sahil03kundu-code/ArduPilot-SITL) | — |  — | Jul 2026 |
+| [**aima-exercises**](https://github.com/sahil03kundu-code/aima-exercises) `fork` | Exercises for the book Artificial Intelligence: A Modern Approach |  — | Jun 2026 |
+| [**phishing-detector**](https://github.com/sahil03kundu-code/phishing-detector) | — | 🟦 Python | Apr 2026 |
+| [**bharat-health-operating-layer**](https://github.com/sahil03kundu-code/bharat-health-operating-layer) | — |  — | Feb 2026 |
+| [**hybrid_energy_ai**](https://github.com/sahil03kundu-code/hybrid_energy_ai) | — | 🟦 Python | Dec 2025 |
+| [**localrepo**](https://github.com/sahil03kundu-code/localrepo) | — |  — | Dec 2025 |
+| [**Project_1**](https://github.com/sahil03kundu-code/Project_1) | This is my first git repository | 🟥 HTML | Dec 2025 |
 <!-- PROJECTS:END -->
 
 <sub>This list refreshes itself every morning, so nothing gets left out.</sub>
