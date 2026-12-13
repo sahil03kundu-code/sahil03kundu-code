@@ -52,10 +52,10 @@ I study AI & ML at Techno India University in Kolkata. I like ideas that start i
 <!-- PROJECTS:START -->
 | Project | What it is | Stack | Updated |
 |:--|:--|:--|:--|
-| [**leadcloser-ai**](https://github.com/sahil03kundu-code/leadcloser-ai) | — | 🟦 Python | 2d ago |
-| [**agency-autopilot**](https://github.com/sahil03kundu-code/agency-autopilot) | — | 🟦 Python | 8d ago |
-| [**AIML-LAB**](https://github.com/sahil03kundu-code/AIML-LAB) | — | 🟧 Jupyter Notebook | 17d ago |
-| [**AuraKinetix**](https://github.com/sahil03kundu-code/AuraKinetix) | — | 🟦 Python | 29d ago |
+| [**agency-autopilot**](https://github.com/sahil03kundu-code/agency-autopilot) | — | 🟦 Python | today |
+| [**leadcloser-ai**](https://github.com/sahil03kundu-code/leadcloser-ai) | — | 🟦 Python | 3d ago |
+| [**AIML-LAB**](https://github.com/sahil03kundu-code/AIML-LAB) | — | 🟧 Jupyter Notebook | 18d ago |
+| [**AuraKinetix**](https://github.com/sahil03kundu-code/AuraKinetix) | — | 🟦 Python | 30d ago |
 | [**devops_practice**](https://github.com/sahil03kundu-code/devops_practice) | My daily Git, GitHub and Linux placement preparation journey |  — | Nov 2026 |
 | [**echoofme**](https://github.com/sahil03kundu-code/echoofme) | — | 🟥 HTML | Aug 2026 |
 | [**ArduPilot-SITL**](https://github.com/sahil03kundu-code/ArduPilot-SITL) | — |  — | Jul 2026 |
